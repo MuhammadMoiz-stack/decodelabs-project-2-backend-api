@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome to DecodeLabs",
+    "description": "Explore the futuristic task dashboard and try creating some new tasks.",
+    "priority": "High",
+    "status": "Pending",
+    "createdAt": "2026-06-15T10:00:00.000Z",
+    "updatedAt": "2026-06-15T10:41:23.335Z"
+  },
+  {
+    "id": 2,
+    "title": "Implement API Endpoints",
+    "description": "Full CRUD implementation using Node.js and Express.",
+    "priority": "Medium",
+    "status": "Completed",
+    "createdAt": "2026-06-15T11:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Design UI Components",
+    "description": "Create glassmorphic components with modern CSS features.",
+    "priority": "Low",
+    "status": "Completed",
+    "createdAt": "2026-06-15T12:00:00.000Z"
+  }
+]
